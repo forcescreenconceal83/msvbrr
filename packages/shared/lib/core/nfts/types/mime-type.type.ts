@@ -1,0 +1,15 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+export type MimeType =
+    | 'image/jpeg'
+    | 'image/png'
+    | 'image/webp'
+    | 'image/gif'
+    | 'video/x-msvideo'
+    | 'video/mp4'
+    | 'video/mpeg'
+    | 'audio/mpeg'
+    | 'audio/wav'
+    | 'model/obj'
+    | 'model/u3d'
+    | 'application/pdf'
+    | 'text/plain'

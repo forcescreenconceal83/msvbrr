@@ -1,0 +1,10 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import { getBech32AddressFromAddressTypes } from '../../getBech32AddressFromAddressTypes'
+import { AliasOutput, GovernorAddressUnlockCondition, UnlockConditionType } from '@iota/sdk/out/types'
+
+export function getGovernorAddressFromAliasOutput(output: AliasOutput): string {
+    const governorUnlockCondition = output.unlockConditions.find(
+        (unlockCondition) => unlockCondition.type === UnlockConditionType.GovernorAddress
+    ) as GovernorAddressUnlockCondition
+    return getBech32AddressFromAddressTypes(governorUnlockCondition.address)
+}

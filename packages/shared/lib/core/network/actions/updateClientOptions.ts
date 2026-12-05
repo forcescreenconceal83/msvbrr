@@ -1,0 +1,26 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+import { ClientOptions } from '@core/network'
+import { activeProfile, updateActiveProfile } from '@core/profile'
+import { setClientOptions } from '@core/profile-manager'
+import { get } from 'svelte/store'
+
+/**
+ * Update the client options for a profile.
+ *
+ * @method updateClientOptions
+ *
+ * @param {Partial<ClientOptions>} clientOptions
+ *
+ * @returns {void}
+ */
+
+export function updateClientOptions(clientOptionsToUpdate: Partial<ClientOptions>): Promise<void> {
+    const currentClientOptions = get(activeProfile)?.clientOptions
+    const clientOptions = { ...currentClientOptions, ...clientOptionsToUpdate }
+    if (clientOptions?.nodes || clientOptions?.primaryNode) {
+        updateActiveProfile({ clientOptions })
+        return setClientOptions(clientOptions)
+    } else {
+        return Promise.reject('Must have at least one node set in the client options')
+    }
+}

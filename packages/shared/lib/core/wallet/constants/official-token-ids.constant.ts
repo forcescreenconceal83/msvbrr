@@ -1,0 +1,4 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+export const OFFICIAL_TOKEN_IDS: string[] = [
+    '0x08ff311f59790ccb85343a36fbac2f06d233734794404142b308c13f2c616935b50600000000',
+]

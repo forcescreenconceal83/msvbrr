@@ -1,0 +1,2 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+export const PROPOSAL_ID_REGEX = /(0x)[0-9A-Fa-f]{64}/

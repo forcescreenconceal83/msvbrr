@@ -1,0 +1,14 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import { ISvg } from '../interfaces'
+
+export const RADIO_SVG: ISvg = {
+    width: 24,
+    height: 24,
+    path: [
+        {
+            d: 'M7 12L10.5 15.5L17 9',
+            strokeWidth: '2',
+            strokeLinecap: 'round',
+        },
+    ],
+}
